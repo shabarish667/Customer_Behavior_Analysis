@@ -1,2 +1,3 @@
 # Customer_Behavior_Analysis
 End-to-end retail customer shopping behaviour analysis using Python, Pandas, SQL Server, and Power BI.
+This project focuses on analyzing retail customer shopping behaviour to understand purchasing patterns, customer preferences, and spending trends. It follows an end-to-end data analytics approach, starting with data loading, cleaning, and Exploratory Data Analysis (EDA) using Python. The cleaned data is then analyzed using Microsoft SQL Server to extract meaningful insights. Finally, an interactive Power BI dashboard is developed to visualize key findings and present business insights that can support data-driven decision-making.
